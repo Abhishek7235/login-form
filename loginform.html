@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<!-- saved from url=(0035)http://127.0.0.1:5500/bharani.html? -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Class sheet</title>
+    <style> body{
+        background-image: url(https://i.pinimg.com/originals/e7/9d/84/e79d844f37d4b8137277a2f5d04ab1d1.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-size: 100%;
+    }
+        div{
+        
+           box-shadow: 5px;
+             width:40%; 
+           
+            height: 50px;
+          font-size:x-large;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          border:solid black ;
+          border-radius: 20px;
+         color: silver;
+        }
+        table{
+            height: fit-content;
+        }
+           input{
+            width: 200px;
+            height: 30px;
+            font-size: x-large;
+            font-weight: bolder;
+            border: solid rgb(157, 16, 16);
+            border-radius: 20px;
+        } 
+        button{
+            border:solid rgb(111, 105, 105);
+            border-radius: 20px;
+            width: 100px;
+            height: 40px;
+            background-color: black;
+            color: silver;
+        } 
+            </style>
+</head>
+<body>
+    <div>  <h1>Attendance Login</h1>
+    
+            <form>
+                <table> 
+                     <tbody><tr>
+                        <td> 
+                             <label for="na">name</label></td>
+                             <td><input type="name" id="na"></td>
+                    </tr>
+    
+                            <tr>
+                                <td>
+                                    <label for="nu">number</label></td>
+                                    <td><input type="number" id="nu"> 
+                                </td>
+                            </tr>
+    
+                             <tr>
+                                <td> 
+                                    <label for="em">email</label></td>
+                                  <td><input type="email" id="em">
+                                </td>
+                             </tr>
+    
+                             <tr>
+                                <td>
+                                    <button>login</button> 
+                                </td>
+                            </tr>
+    
+                    </tbody></table>
+            </form>
+            
+
+        </div>
+       
+    <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
